@@ -41,6 +41,15 @@ def home():
     )
 
 
+@app.get('/api/version')
+def version():
+    cfg = load_config()
+    return jsonify({
+        'app_name': cfg['app_name'],
+        'version': cfg['version']
+    })
+
+
 @app.get('/api/report')
 def report():
     return jsonify({
