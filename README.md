@@ -1,4 +1,4 @@
-# Flask DevOps Lab
+# Flask DevOps Lab - Git, GitHub & Docker Workflow
 
 A small Flask diagnostic application used to practice a professional full-stack
 workflow with Git, GitHub, and Docker.
