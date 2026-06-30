@@ -41,6 +41,17 @@ def home():
     )
 
 
+@app.get('/api/status')
+def status():
+    cfg = load_config()
+    routes = sorted(str(rule) for rule in app.url_map.iter_rules())
+    return jsonify({
+        'app_name': cfg['app_name'],
+        'version': cfg['version'],
+        'routes': routes
+    })
+
+
 @app.get('/api/version')
 def version():
     cfg = load_config()
