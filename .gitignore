@@ -2,3 +2,4 @@
 .env
 *.log
 server.log
+__pycache__/
